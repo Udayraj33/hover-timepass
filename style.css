@@ -1,0 +1,38 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    background-color: rgb(117, 153, 153);
+     
+}
+#main{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+}
+#box1:hover{
+    background-color: brown;
+}
+#box2:hover{
+    background-color: blue;
+}
+#box3:hover{
+    background-color: blanchedalmond;
+}
+#box2{
+    border-radius: 50%;
+}
+#box3{
+    margin-top: 40px;
+    rotate: 45deg;
+}
+.shape{
+    margin: 10px;
+    width: 150px;
+    height: 150px;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
